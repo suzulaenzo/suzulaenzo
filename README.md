@@ -91,13 +91,3 @@ src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/exp
 <br />
 
 ---
-
-
-
-### Now Playing 🎧
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31eual7dirae4mpafm2gld5djhqq&cover_image=false&theme=default&show_offline=false&background_color=121212&interchange=false)](https://github.com/kittinan/spotify-github-profile)
-
-
-
----
