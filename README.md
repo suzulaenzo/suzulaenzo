@@ -1,4 +1,4 @@
-## Heyyo, I'm <a href="suzulaenzo.github.io/EnzoSuzula/" target="_blank">Enzo Suzula</a>!
+## Heyyo, I'm <a href="suzulaenzo.github.io/suzulaenzo/" target="_blank">Enzo Suzula</a>!
 (Use dark theme to find my socials ;)
 
 <a href="https://suzulaenzo.vercel.app" target="_blank"><img align="left" alt="Enzo Suzula | Portfolio " width="22px" 
