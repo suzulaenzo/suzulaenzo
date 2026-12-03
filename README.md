@@ -5,7 +5,7 @@ Rio de Janeiro, Brasil · Estudante de Engenharia de Software (UNIASSELVI)
 
 Desenvolvo sistemas web para o setor público desde 2024. Criei o **Portal do Contribuinte de Duque de Caxias**, que hoje passa de **100 mil acessos por mês**, e atualmente sou Desenvolvedor Full Stack na Prefeitura de São João de Meriti, trabalhando com sistemas internos, automação de processos e web scraping.
 
-🇺🇸 *Full Stack Developer from Rio de Janeiro, Brazil. I build web systems with React, Node.js, TypeScript and SQL. Built a taxpayer portal with 100k+ monthly visits. Advanced English (C1), open to remote roles.*
+🇺🇸 *Full Stack Developer from Rio de Janeiro, Brazil. I build web systems with React, Node.js, TypeScript and SQL. Built a taxpayer portal with 100k+ monthly visits. Advanced English (C1). Open to remote, hybrid or on-site roles, and to relocation, including abroad.*
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://suzulaenzo.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suzulaenzo/)
@@ -57,4 +57,4 @@ Portal que centraliza serviços tributários, formulários e legislação do mun
 
 ---
 
-📫 Aberto a oportunidades como **Desenvolvedor Full Stack Júnior** (remoto, híbrido ou presencial no RJ). Fale comigo por [e-mail](mailto:suzulaenzo@gmail.com) ou pelo [LinkedIn](https://www.linkedin.com/in/suzulaenzo/).
+📫 Aberto a oportunidades como **Desenvolvedor Full Stack Júnior** (remoto, híbrido ou presencial, com disponibilidade para mudança, inclusive para o exterior). Fale comigo por [e-mail](mailto:suzulaenzo@gmail.com) ou pelo [LinkedIn](https://www.linkedin.com/in/suzulaenzo/).
