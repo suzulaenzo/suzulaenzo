@@ -1,6 +1,6 @@
 # Olá, eu sou o Enzo Suzula 👋
 
-**Desenvolvedor Full Stack** · React · Node.js · TypeScript · SQL
+**Desenvolvedor Full Stack** · React · Node.js · TypeScript · SQL <br>
 Rio de Janeiro, Brasil · Estudante de Engenharia de Software (UNIASSELVI)
 
 Desenvolvo sistemas web para o setor público desde 2024. Criei o **Portal do Contribuinte de Duque de Caxias**, que hoje passa de **100 mil acessos por mês**, e atualmente sou Desenvolvedor Full Stack na Prefeitura de São João de Meriti, trabalhando com sistemas internos, automação de processos e web scraping.
