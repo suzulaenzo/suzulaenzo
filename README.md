@@ -1,93 +1,60 @@
-## Heyyo, I'm <a href="suzulaenzo.github.io/suzulaenzo/" target="_blank">Enzo Suzula</a>!
-(Use dark theme to find my socials ;)
+# Olá, eu sou o Enzo Suzula 👋
 
-<a href="https://suzulaenzo.vercel.app" target="_blank"><img align="left" alt="Enzo Suzula | Portfolio " width="22px" 
-src="https://github.com/Aakarsh-B/trying-repos/blob/master/www.svg" />
-</a>
+**Desenvolvedor Full Stack** · React · Node.js · TypeScript · SQL
+Rio de Janeiro, Brasil · Estudante de Engenharia de Software (UNIASSELVI)
 
-<a href="https://www.linkedin.com/in/suzulaenzo" target="_blank"><img align="left" alt="Enzo Suzula | LinkedIn" width="22px" 
-src="https://github.com/Aakarsh-B/trying-repos/blob/master/linkedin.svg" />
-</a>
+Desenvolvo sistemas web para o setor público desde 2024. Criei o **Portal do Contribuinte de Duque de Caxias**, que hoje passa de **100 mil acessos por mês**, e atualmente sou Desenvolvedor Full Stack na Prefeitura de São João de Meriti, trabalhando com sistemas internos, automação de processos e web scraping.
 
-<a href="https://instagram.com/suzulaenzo" target="_blank"><img align="left" alt="Enzo Suzula | Instagram" width="22px" 
-src="https://github.com/Aakarsh-B/trying-repos/blob/master/insta.svg" />
-</a>
+🇺🇸 *Full Stack Developer from Rio de Janeiro, Brazil. I build web systems with React, Node.js, TypeScript and SQL. Built a taxpayer portal with 100k+ monthly visits. Advanced English (C1), open to remote roles.*
 
-<a href="mailto:suzulaenzo@gmail.com" target="_blank"> <img align="left" alt="Enzo Suzula | Gmail" width="23.5px" 
-src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/White/Gmail_white.svg"/>
-</a>
-
-<br/>
-<br/>
-
-
-### Languages and Tools:
-
-
-<a href="https://g.co/kgs/fwQboix" target="_blank"><img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-</a>
-
-<a href="https://www.w3schools.com/css/" target="_blank"><img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-</a>
-
-<a href="https://www.python.org" target="_blank"> <img align="left" alt="Python" width="26px" 
-src="https://github.com/Aakarsh-B/trying-repos/blob/master/python-5.svg?raw=true"/>
-</a>
-
-<a href="https://www.java.com/" target="_blank"> <img align="left" alt="Java" width="26px" 
-src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" />
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img align="left" alt="JavaScript" width="26px"
-src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" />
-</a>
-
-<a href="https://www.cprogramming.com/" target="_blank"> <img align="left" alt="C" width="26px" 
-src="https://github.com/Aakarsh-B/trying-repos/blob/master/c-programming.png"/> 
-</a>
-
-<a href="https://www.w3schools.com/cpp/" target="_blank"> <img align="left" alt="C++" width="26px" 
-src="https://github.com/Aakarsh-B/trying-repos/blob/master/c++.png"/> 
-</a>
-
-<a href="https://git-scm.com/" target="_blank"> <img align="left" alt="git" width="26px" 
-src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"/> 
-</a>
-
-<a href ="https://github.com"> <img align="left" alt="GitHub" width="26px" 
-src="https://github.com/Aakarsh-B/trying-repos/blob/master/github.svg" />
-</a>
-
-<br />
-<br />
-
-### Softwares:
-
-<a href="https://code.visualstudio.com"> <img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" /> 
-</a>
-
-<a href="https://react.dev" target="_blank"> <img align="left" alt="React.js" width="26px" 
-src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg"/>
-</a>
-
-<a href="https://fastapi.tiangolo.com/" target="_blank"> <img align="left" alt="FastAPI" width="26px" 
-src="https://github.com/devicons/devicon/blob/master/icons/fastapi/fastapi-plain.svg" />
-</a>
-
-<a href="https://nodejs.org" target="_blank"> <img align="left" alt="Node.js" width="26px"
-src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg"/>
-</a>
-
-<a href="https://www.djangoproject.com/" target="_blank"> <img align="left" alt="Django" width="26px" 
-src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain.svg" />
-</a>
-
-<a href="https://expressjs.com" target="_blank"> <img align="left" alt="Express.js" width="26px" 
-src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg"/>
-</a>
-
-
-<br />
-<br />
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://suzulaenzo.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suzulaenzo/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suzulaenzo@gmail.com)
 
 ---
+
+### 🚀 Projetos em destaque
+
+**[DevScope AI](https://github.com/suzulaenzo/devscope_ai)** · [acessar](https://devscope-ai-phi.vercel.app)
+Analisador de repositórios do GitHub: identifica o tipo de projeto e avalia o código como um revisor sênior faria, com análise estática (AST), vulnerabilidades de dependências e recomendações priorizadas.
+`Next.js` `React` `TypeScript` `Tailwind CSS`
+
+**[Portal do Contribuinte · Duque de Caxias](https://github.com/suzulaenzo/portalpmdc)**
+Portal que centraliza serviços tributários, formulários e legislação do município, com painel de acessos e acessibilidade (VLibras). Mais de 100 mil acessos mensais.
+`JavaScript` `HTML` `CSS` `Google Analytics`
+
+---
+
+### 🛠️ Tecnologias
+
+**Front-end**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Back-end**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+**Banco de dados**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Ferramentas**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+---
+
+📫 Aberto a oportunidades como **Desenvolvedor Full Stack Júnior** (remoto, híbrido ou presencial no RJ). Fale comigo por [e-mail](mailto:suzulaenzo@gmail.com) ou pelo [LinkedIn](https://www.linkedin.com/in/suzulaenzo/).
